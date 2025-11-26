@@ -97,22 +97,4 @@ We only provide Windows version here, you can change the command for Linux. Reme
      ```bash
        $ python realtime_facenet_yolo_gpu.py
      ```
-     
-
-## References
-
-A special thanks to the following:
-
-* davidsandberg https://github.com/davidsandberg/facenet
-
-  Provided FaceNet code for training and embedding generation
-
-
-* sthanhng https://github.com/sthanhng/yoloface
-
-  Provided a YOLO model trained on WIDER FACE for real-time facial detection
-
-
-* cryer https://github.com/cryer/face_recognition
-
-  Provided a framework for moving images from webcam to model, model to real-time on-screen bounding boxes and names
+   
